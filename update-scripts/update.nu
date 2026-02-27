@@ -38,9 +38,11 @@ def hash_from_asset [asset: record]: nothing -> string {
     return (hex_to_sri $hex_hash)
   }
 
-  nix store prefetch-file --hash-type sha256 --json $asset.browser_download_url
-  | from json
-  | get hash
+  (
+    nix store prefetch-file --hash-type sha256 --json $asset.browser_download_url
+    | from json
+    | get hash
+  )
 }
 
 export def generate_sources []: nothing -> record {
