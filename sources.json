@@ -1,0 +1,15 @@
+{
+  "version": "M138.0.7204.303",
+  "x86_64-linux": {
+    "url": "https://github.com/Alex313031/thorium/releases/download/M138.0.7204.303/Thorium_Browser_138.0.7204.303_AVX2.AppImage",
+    "hash": "sha256-sXzUgqZ9loprBCObHXLRjkW15EzFFMBbqqqxuQ+ZIjA="
+  },
+  "x86_64-darwin": {
+    "url": "https://github.com/Alex313031/Thorium-MacOS/releases/download/M138.0.7204.303/Thorium_MacOS_x64.dmg",
+    "hash": "sha256-mjHE0/6h9qSfKUPzDTQA73z/u4q4FVZ+gwSbiGUrh3g="
+  },
+  "aarch64-darwin": {
+    "url": "https://github.com/Alex313031/Thorium-MacOS/releases/download/M138.0.7204.303/Thorium_MacOS_ARM64.dmg",
+    "hash": "sha256-AfdzUvQEReXDmoOMbkgZigm2TBSw7EI8g/2bRh4NcGk="
+  }
+}
